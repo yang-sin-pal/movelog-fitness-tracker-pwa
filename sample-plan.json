@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "1.0",
+  "planId": "beginner-table-tennis-week-01",
+  "title": "Beginner Fitness + Table Tennis",
+  "weekStart": "2026-12-28",
+  "goal": [
+    "general_fitness",
+    "strength",
+    "endurance",
+    "mobility",
+    "coordination"
+  ],
+  "experience": "beginner",
+  "equipment": [
+    "bodyweight"
+  ],
+  "trainingDaysPerWeek": 3,
+  "days": [
+    {
+      "day": "Monday",
+      "type": "training",
+      "title": "Full-body strength",
+      "durationMinutes": 50,
+      "warmup": [
+        "Easy marching – 2 min",
+        "Arm circles – 10 each direction",
+        "Shoulder rolls – 10",
+        "Hip circles – 10",
+        "Controlled bodyweight squats – 10",
+        "Gentle ankle mobility – 1 min"
+      ],
+      "exercises": [
+        {
+          "id": "squat",
+          "name": "Bodyweight squat",
+          "sets": 2,
+          "target": "8–12 reps",
+          "restSeconds": 60,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Move with control; use a comfortable range."
+        },
+        {
+          "id": "wall-pushup",
+          "name": "Wall or knee push-up",
+          "sets": 2,
+          "target": "6–10 reps",
+          "restSeconds": 60,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Choose the easier variation that lets you keep good form."
+        },
+        {
+          "id": "glute-bridge",
+          "name": "Glute bridge",
+          "sets": 2,
+          "target": "12 reps",
+          "restSeconds": 60,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Pause briefly at the top without arching your back."
+        },
+        {
+          "id": "bird-dog",
+          "name": "Bird dog",
+          "sets": 2,
+          "target": "8 each side",
+          "restSeconds": 45,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Keep hips steady; move slowly."
+        },
+        {
+          "id": "calf-raise",
+          "name": "Standing calf raise",
+          "sets": 2,
+          "target": "12–15 reps",
+          "restSeconds": 45,
+          "tutorialUrl": "https://www.youtube.com/watch?v=C7-xW9mRNiI",
+          "imageUrl": "",
+          "notes": "Hold a stable surface if balance support is needed."
+        },
+        {
+          "id": "plank",
+          "name": "Plank",
+          "sets": 2,
+          "target": "15–25 sec",
+          "restSeconds": 60,
+          "tutorialUrl": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/your-exercise-solution/combined-movements/core-workout",
+          "imageUrl": "",
+          "notes": "Use a knee-supported version if needed."
+        }
+      ],
+      "cooldown": [
+        "Slow walking – 2 min",
+        "Gentle quadriceps stretch",
+        "Chest stretch",
+        "Hamstring stretch",
+        "Slow breathing – 1 min"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "type": "easy",
+      "title": "Active recovery",
+      "durationMinutes": 25,
+      "warmup": [],
+      "exercises": [
+        {
+          "id": "walk",
+          "name": "Comfortable walk",
+          "sets": 1,
+          "target": "15–20 min",
+          "restSeconds": 0,
+          "tutorialUrl": "",
+          "imageUrl": "",
+          "notes": "Easy pace; finish feeling refreshed."
+        },
+        {
+          "id": "mobility",
+          "name": "Gentle mobility",
+          "sets": 1,
+          "target": "5–10 min",
+          "restSeconds": 0,
+          "tutorialUrl": "https://www.youtube.com/watch?v=C7-xW9mRNiI",
+          "imageUrl": "",
+          "notes": "Shoulders, upper back, hips and ankles; stay in a comfortable range."
+        }
+      ],
+      "cooldown": []
+    },
+    {
+      "day": "Wednesday",
+      "type": "training",
+      "title": "Cardio + table tennis coordination",
+      "durationMinutes": 45,
+      "warmup": [
+        "Easy walking – 3 min",
+        "Arm swings – 1 min",
+        "Shoulder rotations – 1 min",
+        "Gentle side steps – 2 min",
+        "Ankle movements – 1 min"
+      ],
+      "exercises": [
+        {
+          "id": "brisk-walk",
+          "name": "Brisk walk or easy jog",
+          "sets": 1,
+          "target": "15–20 min",
+          "restSeconds": 0,
+          "tutorialUrl": "",
+          "imageUrl": "",
+          "notes": "Choose a pace where you can still talk."
+        },
+        {
+          "id": "side-steps",
+          "name": "Side-to-side steps",
+          "sets": 3,
+          "target": "30 sec",
+          "restSeconds": 30,
+          "tutorialUrl": "https://www.youtube.com/watch?v=C7-xW9mRNiI",
+          "imageUrl": "",
+          "notes": "Controlled steps, no sudden maximal changes of direction."
+        },
+        {
+          "id": "forward-back-steps",
+          "name": "Forward and backward steps",
+          "sets": 3,
+          "target": "30 sec",
+          "restSeconds": 30,
+          "tutorialUrl": "https://www.youtube.com/watch?v=C7-xW9mRNiI",
+          "imageUrl": "",
+          "notes": "Stay balanced and move comfortably."
+        },
+        {
+          "id": "balance",
+          "name": "Single-leg balance",
+          "sets": 2,
+          "target": "20 sec each side",
+          "restSeconds": 30,
+          "tutorialUrl": "",
+          "imageUrl": "",
+          "notes": "Stand near a wall or stable support."
+        },
+        {
+          "id": "dead-bug",
+          "name": "Dead bug",
+          "sets": 2,
+          "target": "8 each side",
+          "restSeconds": 45,
+          "tutorialUrl": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/your-exercise-solution/combined-movements/core-workout",
+          "imageUrl": "",
+          "notes": "Move slowly; keep your back comfortable."
+        }
+      ],
+      "cooldown": [
+        "Slow walking – 3 min",
+        "Gentle calf, hip and shoulder stretches"
+      ]
+    },
+    {
+      "day": "Thursday",
+      "type": "rest",
+      "title": "Recovery",
+      "durationMinutes": 0,
+      "warmup": [],
+      "exercises": [],
+      "cooldown": [
+        "Optional gentle stretching or relaxed walking; no workout required."
+      ]
+    },
+    {
+      "day": "Friday",
+      "type": "training",
+      "title": "Strength + core stability",
+      "durationMinutes": 50,
+      "warmup": [
+        "Easy marching – 2 min",
+        "Arm circles – 1 min",
+        "Hip hinges – 10",
+        "Gentle supported reverse lunges – 5 each side",
+        "Shoulder mobility – 1 min"
+      ],
+      "exercises": [
+        {
+          "id": "reverse-lunge",
+          "name": "Supported reverse lunge",
+          "sets": 2,
+          "target": "8 each leg",
+          "restSeconds": 60,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Hold a stable support if needed; keep the range comfortable."
+        },
+        {
+          "id": "incline-pushup",
+          "name": "Incline or wall push-up",
+          "sets": 2,
+          "target": "8–10 reps",
+          "restSeconds": 60,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Use a stable wall or counter; do not use an unstable surface."
+        },
+        {
+          "id": "glute-bridge-fri",
+          "name": "Glute bridge",
+          "sets": 2,
+          "target": "12 reps",
+          "restSeconds": 60,
+          "tutorialUrl": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/",
+          "imageUrl": "",
+          "notes": "Controlled movement."
+        },
+        {
+          "id": "superman",
+          "name": "Gentle superman",
+          "sets": 2,
+          "target": "8–10 reps",
+          "restSeconds": 45,
+          "tutorialUrl": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/your-exercise-solution/combined-movements/core-workout",
+          "imageUrl": "",
+          "notes": "Use a small comfortable lift; skip if uncomfortable."
+        },
+        {
+          "id": "dead-bug-fri",
+          "name": "Dead bug",
+          "sets": 2,
+          "target": "8 each side",
+          "restSeconds": 45,
+          "tutorialUrl": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/your-exercise-solution/combined-movements/core-workout",
+          "imageUrl": "",
+          "notes": "Slow and controlled."
+        },
+        {
+          "id": "side-plank",
+          "name": "Knee-supported side plank",
+          "sets": 2,
+          "target": "15–20 sec each side",
+          "restSeconds": 45,
+          "tutorialUrl": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/your-exercise-solution/combined-movements/core-workout",
+          "imageUrl": "",
+          "notes": "Keep the hold short and comfortable."
+        }
+      ],
+      "cooldown": [
+        "Slow walking – 2 min",
+        "Gentle full-body stretches",
+        "Slow breathing"
+      ]
+    },
+    {
+      "day": "Saturday",
+      "type": "easy",
+      "title": "Table tennis / recreation",
+      "durationMinutes": 35,
+      "warmup": [
+        "5–10 min gradual warm-up before playing"
+      ],
+      "exercises": [
+        {
+          "id": "table-tennis",
+          "name": "Table tennis or enjoyable activity",
+          "sets": 1,
+          "target": "20–40 min, according to energy",
+          "restSeconds": 0,
+          "tutorialUrl": "",
+          "imageUrl": "",
+          "notes": "Recreational effort. Table tennis counts as physical activity; reduce duration if tired."
+        }
+      ],
+      "cooldown": [
+        "5 min easy walking after play"
+      ]
+    },
+    {
+      "day": "Sunday",
+      "type": "rest",
+      "title": "Complete rest + weekly review",
+      "durationMinutes": 0,
+      "warmup": [],
+      "exercises": [],
+      "cooldown": [
+        "Rest, hydrate, eat regular balanced meals and review the week."
+      ]
+    }
+  ],
+  "progression": {
+    "week1": "Learn the movements; use the lower end of the repetition range and 2 sets.",
+    "week2": "Repeat with comfortable technique and consistency.",
+    "week3": "Add 1–2 repetitions to selected exercises if recovery is good.",
+    "week4": "Consider adding a set to only a few exercises if the previous weeks felt manageable."
+  },
+  "tutorialSources": [
+    {
+      "title": "Beginner bodyweight workout video",
+      "url": "https://www.youtube.com/watch?v=C7-xW9mRNiI"
+    },
+    {
+      "title": "No-equipment exercise technique guide",
+      "url": "https://ramspreparacionfisica.com/en/guides/no-equipment-workout-at-home/"
+    },
+    {
+      "title": "Core exercise demonstrations",
+      "url": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/your-exercise-solution/combined-movements/core-workout"
+    }
+  ]
+}
